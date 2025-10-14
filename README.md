@@ -18,7 +18,7 @@ pip install vyper
 
 ```
 
-### To run
+### How To run
 
 ```
 venv\Scripts\activate
@@ -26,7 +26,7 @@ truffle compile
 
 ```
 
-### Test
+### How To Test
 
 ```shell
 source .env
